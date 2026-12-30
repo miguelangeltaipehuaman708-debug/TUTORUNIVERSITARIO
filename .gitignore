@@ -1,0 +1,6 @@
+/bin/
+*.class
+*.neodatis
+*.neodatis.*
+tutorias.txt
+.metadata/
